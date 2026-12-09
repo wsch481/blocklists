@@ -1,2 +1,1 @@
-||pics^
-||kali.download^
+*kali.download*
